@@ -33,9 +33,9 @@ const SESSION_SECRET =
   process.env.SESSION_SECRET?.trim() || vault.sessionSecret || crypto.randomBytes(32).toString('hex');
 
 const LOCKED_PLATFORM_NAME = '1XBET';
-const WALLET_VODAFONE = '01090954874';
-const WALLET_ORANGE = '01090954874';
-const WALLET_ETISALAT = '01131837307';
+const WALLET_VODAFONE = '01098688815';
+const WALLET_ORANGE = '01098688815';
+const WALLET_ETISALAT = '01098688815';
 const LOCKED_WALLET_BY_KEY: Record<string, string> = {
   vodafone_cash: WALLET_VODAFONE,
   orange_cash: WALLET_ORANGE,
